@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Démo Sass / SCSS</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+<body>
+    <div><span>Nested scss</span></div>
+
+    <div class="container">
+        <article role="main" class="inverse">
+            <h1>Mon Article Principal</h1>
+            <p>Ce bloc utilise la police de <strong>_base.scss</strong> et prend 62.5% de la largeur grâce aux calculs automatiques de <strong>math.scss</strong>.</p>
+        </article>
+        
+        <aside role="complementary" class="info">
+            <h2>Barre latérale</h2>
+            <p>Ce bloc prend 31.25% de la largeur. Il utilise aussi le Mixin de <strong>_theme.scss</strong> (couleur DarkGray).</p>
+        </aside>
+    </div>
+
+    <div class="container" style="gap: 10px; margin-top: 20px;">
+        <div class="error">Message d'alerte (Theme Rouge)</div>
+        <div class="success">Message de succès (Theme Vert)</div>
+    </div>
+
+    <div style="margin-top: 20px;">
+        <div class="message error">
+            <strong>Erreur :</strong> Ce bloc hérite de la boîte grise de base grâce à <code>@extend</code>, mais possède une bordure rouge !
+        </div>
+    </div>
+
+
+    <div style="margin-top: 20px;">
+        <div class="">
+            <strong>Sans class</strong> 
+        </div>
+    </div>
+
+    <button class="add-btn">Ajouter des colonnes</button>
+    <div class="col-container">
+    </div>
+</body>
+    <script defer src="./script.js"></script>
+
+</html>

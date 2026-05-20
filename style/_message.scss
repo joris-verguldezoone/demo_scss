@@ -1,0 +1,26 @@
+%message-shared {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+}
+
+%equal-heights { // ne sera pas compilé
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.success {
+  @extend %message-shared;
+  border-color: green;
+}
+
+.error {
+  @extend %message-shared;
+  border-color: red;
+}
+
+.warning { // sera compilé
+  @extend %message-shared;
+  border-color: yellow;
+}
+

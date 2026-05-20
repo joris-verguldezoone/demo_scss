@@ -1,0 +1,21 @@
+// main.scss
+
+@use 'base';
+@use 'theme';
+@use 'message';
+@use 'operator';
+@use 'math';
+
+.inverse {
+  background-color: base.$primary-color;
+  color: white;
+}
+
+body{
+  div {
+    span{
+      color:greenyellow
+    }
+  };
+}
+ 

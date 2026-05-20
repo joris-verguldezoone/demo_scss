@@ -1,0 +1,35 @@
+@use "sass:math";
+
+$total-columns: 12;
+
+$liste-couleurs: red, orange, yellow, green, teal, cyan, 
+                 blue, purple, indigo, pink, crimson, deepskyblue;
+
+.col-container {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100vw; // largeur parent
+  min-height: 40vh; 
+  background-color: #eee; 
+  gap: 5px;
+// # = compute
+  @for $i from 1 through $total-columns {
+    .col-#{$i} { // 12 enfants suivant la largeur du parent
+      width: calc(#{
+        math.div($i, $total-columns) 
+        * 100%} 
+        - 5px); 
+      
+      background-color: nth($liste-couleurs, $i); // nth permet d'acceder a une liste
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+      font-weight: bold;
+      cursor: pointer;
+
+      @if nth($liste-couleurs, $i) == yellow or nth($liste-couleurs, $i) == cyan {
+        color: #333;
+      }
+    }
+  }
+}

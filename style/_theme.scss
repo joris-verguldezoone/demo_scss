@@ -1,0 +1,25 @@
+@use 'base';
+
+@mixin theme($theme: DarkGray) {
+  background: $theme;
+  box-shadow: 0 0 1px rgba($theme, .25);
+  color: #fff;
+}
+
+.info {
+  @include theme;
+}
+.error {
+  @include theme($theme: DarkRed); // Couleur
+}
+// .error {
+//   @include theme($theme: base.$error-background); // variable Scss
+// }
+// .error {
+//   @include theme($theme: var(--error-background)); // variable css
+// }
+
+.success {
+  @include theme($theme: DarkGreen);
+}
+

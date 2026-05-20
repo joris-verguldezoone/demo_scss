@@ -1,0 +1,22 @@
+@use "sass:math";
+
+.container {
+  display: flex;
+}
+
+article[role="main"] {
+  width: math.div(600px, 960px) * 100%;
+}
+
+aside[role="complementary"] {
+  width: math.div(300px, 960px) * 100%;
+  margin-left: auto;
+}
+
+// cheatsheet 
+
+// math.round(3.6) = 4 (arrondi au plus proche)
+
+// math.ceil(3.1) = 4 (arrondi au supérieur)
+
+// math.floor(3.9) = 3 (arrondi à l'inférieur)
